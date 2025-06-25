@@ -1,4 +1,4 @@
-# Eyepax React E-commerce Application
+# React E-commerce Application
 
 A modern, full-featured e-commerce React application built with TypeScript, featuring advanced UI components, state management, authentication, and theming capabilities.
 
@@ -271,7 +271,7 @@ The application uses Vite for optimized builds with:
 
 ## 📄 License
 
-This project is private and proprietary to Eyepax.
+This project is Nhi Võ / Ulbert Võ
 
 ---
 
